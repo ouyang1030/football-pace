@@ -10,12 +10,12 @@ and UEFA Women's Euro 2022 and 2025.
 
 Run notebooks 1-4 in order, from inside that folder.
 
-| Notebook                                  | What it does                                                                                                                                                                                                                                        | Paper |
-| ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
+| Notebook                                  | What it does                                                                                                                                                                                                                                                                                         | Paper |
+| ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
 | `1-load-and-convert-statsbomb-data.ipynb` | Downloads the StatsBomb open data (events + 360 frames) with socceraction's `StatsBombLoader` and saves each match to HDF5. Then computes four established PoP metrics for the women's tournaments 2019–2025 and fits the mixed models of the conference paper (Table 1, Figure 1, trends by metric) | [1]   |
-| `2-Pace-of-Play-index.ipynb`              | Computes the possession-level PoP variables and the four baseline metrics (Table 1), standardises them, runs the EFA item screening and builds the Horst-weighted Pace of Play Index (PPI). Outputs Figure 1, Fig. S1 and Tables S4–S6 | [2]   |
-| `3-build-pace-model-analysis.ipynb`       | Tests how sensitive the PPI is to the weighting rule (Table S1), compares counter vs regular play against the baselines (Table S2), estimates sex differences with mixed models, splits PPI differences into item contributions, and draws Figure 2 | [2]   |
-| `4-tactical-clustering.ipynb`             | Derives pace states: compares clustering methods (Table S3), fits K-means with K = 2, bootstraps the boundary (95% CI), and outputs Figure 3, the pace-state profile with Youden cut-points (Table 2) and the EURO 2024 final case example (Figure 4) | [2]   |
+| `2-Pace-of-Play-index.ipynb`              | Computes the possession-level PoP variables and the four baseline metrics (Table 1), standardises them, runs the EFA item screening and builds the Horst-weighted Pace of Play Index (PPI). Outputs Figure 1, Fig. S1 and Tables S4–S6                                                               | [2]   |
+| `3-build-pace-model-analysis.ipynb`       | Tests how sensitive the PPI is to the weighting rule (Table S1), compares counter vs regular play against the baselines (Table S2), estimates sex differences with mixed models, splits PPI differences into item contributions, and draws Figure 2                                                  | [2]   |
+| `4-tactical-clustering.ipynb`             | Derives pace states: compares clustering methods (Table S3), fits K-means with K = 2, bootstraps the boundary (95% CI), and outputs Figure 3, the pace-state profile with Youden cut-points (Table 2) and the EURO 2024 final case example (Figure 4)                                                | [2]   |
 
 ## Data and outputs
 
@@ -55,7 +55,7 @@ Congress of the European College of Sport Science (ECSS), Lausanne, Switzerland.
 
 If you use notebooks 2–4 (the PoP variables, the PPI or the pace states), please cite:
 
-[2] Yang, J., Wu, J., Robertson, S., & Kempe, M. (2026). _Measuring Pace of Play in Elite
+[2] Yang, J., Wu, J., Bassek, M., Robertson, S., & Kempe, M. (2026). _Measuring Pace of Play in Elite
 Football: A Multidimensional Possession-Level Index_ [Manuscript submitted for publication].
 
 ## Acknowledgements
